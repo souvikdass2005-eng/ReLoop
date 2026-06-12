@@ -1,0 +1,6 @@
+{
+  "name": "ReLoop",
+  "description": "Give Things a Second Life. A premium next-generation circular economy marketplace to buy, sell, rent, swap, and repair pre-owned goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
